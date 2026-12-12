@@ -1,14 +1,14 @@
 Package: com.ios26by4s67.4s67board
-Version: 0.1.4
+Version: 0.1.5
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
-Installed-Size: 712
+Installed-Size: 716
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67board_0.1.4_iphoneos-arm.deb
-Size: 327378
-MD5sum: 3780953c9d91827c5341e47b2a23842f
-SHA1: 8972ef950af0ea15a4be835a5e46880fd4bb4eb5
-SHA256: 7494c1908ab8e69cd280e29cecb56472a5b48359724f52ffb07593e7b8b9818c
+Filename: debs/com.ios26by4s67.4s67board_0.1.5_iphoneos-arm.deb
+Size: 329318
+MD5sum: 652f0ff49d31175219f545c6ffdb340d
+SHA1: f21e787f79e5e6c4c4be1e865e067366842969c9
+SHA256: 9143d97d4a9cdfefa2fa65e94c8fcb256789a337252e35964a72a619a0f290ee
 Section: 4S67Board
 Description: Движок тем в стиле iOS 26 для iOS 7 – 10.3.4: темы иконок, скругление углов, масштаб иконок и скрытие подписей.
 Author: 4S67
@@ -17,16 +17,16 @@ Icon: https://ios26by4s67.github.io/assets/4s67board.png
 Name: 4S67Board
 
 Package: com.ios26by4s67.4s67clock
-Version: 0.1.1
+Version: 0.1.2
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
-Installed-Size: 472
+Installed-Size: 488
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67clock_0.1.1_iphoneos-arm.deb
-Size: 123014
-MD5sum: c254edfd7a36c2a44fa4a7b131f62276
-SHA1: 8ab6fdcf773fecf5b1b68d1413173ba97851c1e1
-SHA256: 057b7ba328d81266329b1e18239111c45cad19e3de0e0f8fd90e1d588e83ee38
+Filename: debs/com.ios26by4s67.4s67clock_0.1.2_iphoneos-arm.deb
+Size: 141200
+MD5sum: 5db2d3458c25efa28a3b1401e5b3b75c
+SHA1: e7244fad87ab68024fdcce0ccd4e9093b22cd1ec
+SHA256: 47a4157d6bda614e32856dc45abfacb7e222a3e06f07c01bd33a76a30c95b405
 Section: 4S67Board
 Description: Объёмные часы в стиле iOS 26 на экране блокировки: стекло, объём, цвета, толщина и размер; цвет часов в строке статуса.
 Author: 4S67
