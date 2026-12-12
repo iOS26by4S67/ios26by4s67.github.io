@@ -1,14 +1,14 @@
 Package: com.ios26by4s67.4s67board
-Version: 0.1.1
+Version: 0.1.2
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 680
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67board_0.1.1_iphoneos-arm.deb
-Size: 314156
-MD5sum: d46d42087d490e0a037a8292f0e2d416
-SHA1: 028e60522a62bf92665f1021af5fb9c5920d61a4
-SHA256: 661da8ea0005715f6f7e333a22fd5e55db7ccb17b1d37b4bce7f94f3229730d8
+Filename: debs/com.ios26by4s67.4s67board_0.1.2_iphoneos-arm.deb
+Size: 324582
+MD5sum: bb90888018b3412332ebdb5761f88712
+SHA1: 496b72e0dc230263e1c0d2f1a5a9a30cc3b16ef5
+SHA256: 22aa216e90ccb32bb9c05257bee3bdbf8a4b09b97461dcc87b68e5d52c2ef88f
 Section: 4S67Board
 Description: Движок тем в стиле iOS 26 для iOS 7 – 10.3.4: темы иконок, скругление углов, масштаб иконок и скрытие подписей.
 Author: 4S67
@@ -22,10 +22,10 @@ Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Depends: firmware (>= 1.0)
 Filename: debs/com.ivintagelover.solidglass_26.1-1_iphoneos-arm.deb
-Size: 22914316
-MD5sum: 2b7f0e42038c2804363f56b1206f3a41
-SHA1: 8c973864f6aab720511aa6be5d05d4254e981c4f
-SHA256: 762f4841e871cd2f0e4503c2358fdc971aa53ae37c1b1562bd8dc8e59e81fd2c
+Size: 22914308
+MD5sum: 955cd14b5d038abf43c3ea67e8122162
+SHA1: f5c35a29680428ecc131469a149a20d32d4198d4
+SHA256: 1e87ce08da2d840b1ed73b39b126f53a2895962a6b736dee9773b048c7b8d266
 Section: Themes
 Description: iOS 26 icons for older devices.
 Author: iVintageLover
@@ -40,10 +40,10 @@ Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Depends: firmware (>= 1.0)
 Filename: debs/com.ivintagelover.solidglass18_18.1-1_iphoneos-arm.deb
-Size: 3475546
-MD5sum: 1f0887a38e5121f379b84a12c100e0e9
-SHA1: bae71f194dc167e1507ca9545b48fff45bf8e326
-SHA256: a0fb83df38ad913f38608feb33432820aea0025eb309028e137925d226b55b9b
+Size: 3475552
+MD5sum: e8d8439e51ab204fba69bd846af8aa49
+SHA1: 73d1236db8a617fef4f571ab0bf92826e2031e91
+SHA256: 1f926c91ffd62f4417a381e091d6823d50db2f47e08bc8f737a0198bef98dd5c
 Section: Themes
 Description: iOS 18 icons for older devices.
 Author: iVintageLover
