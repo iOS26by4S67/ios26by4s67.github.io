@@ -1,0 +1,23 @@
+Origin: iOS26by4s67
+Label: iOS26by4s67
+Suite: stable
+Version: 1.0
+Codename: ios26
+Architectures: iphoneos-arm
+Components: main
+Description: Твики и темы в стиле iOS 26 для iOS 7 – 10
+MD5Sum:
+ 3fe6e508b5bd16d92980e3a9129bc621 2222 Packages
+ 8223d8765224b52290e14bedebb2dbb5 1053 Packages.bz2
+ 3ef7e4ea375a6b687e1c6229d27de46c 933 Packages.gz
+ 5a54ee362a5fb92d31ad2de9daa6c4d8 960 Packages.xz
+SHA1:
+ 1cf24534ff64a136ab2fb8c3d46b59155e6f7b64 2222 Packages
+ d996d557df014265d027777534a6dd02d7d71bcb 1053 Packages.bz2
+ b2fb010a60a86cc70fbb65b2007a87b2851f2f4f 933 Packages.gz
+ fc09bf45ae850d177bb15057423ec23476c08061 960 Packages.xz
+SHA256:
+ 73d604e5a9262f04a18c6a45e91d41987a841c102f29c26ae04718b6e1a2bbbf 2222 Packages
+ f734c53ccbcc0f6024ce941caf996aea71c334bbb0fa2de32bb25325634269c9 1053 Packages.bz2
+ 39e3ea4bbb32d32f76f74714ac2c583ac0813bc816fae12af11db3f2e02a63b8 933 Packages.gz
+ adf1b4e7151b2fc0a1f64174ccdc8d9c3993a535cb38c1cdc688442e119d853b 960 Packages.xz

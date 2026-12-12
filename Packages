@@ -1,0 +1,54 @@
+Package: com.ios26by4s67.4s67board
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: iOS26by4s67
+Installed-Size: 992
+Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
+Filename: debs/com.ios26by4s67.4s67board_1.0.0_iphoneos-arm.deb
+Size: 651522
+MD5sum: 87e46d2a8dd746410f2ddfd1338fcabb
+SHA1: 9c320822c408a119537ef0f86fdce094d69e07e8
+SHA256: cea9b4946657b4f52f6b1084aa5db3b1c2ec79155412b253ce31554ca9f5bbcf
+Section: 4S67Board
+Description: Движок тем в стиле iOS 26 для iOS 7 – 10.3.4: темы иконок, скругление углов, масштаб иконок и скрытие подписей.
+Author: 4S67
+Depiction: https://ios26by4s67.github.io/depictions/com.ios26by4s67.4s67board.html
+Icon: https://ios26by4s67.github.io/assets/4s67board.png
+Name: 4S67Board
+
+Package: com.ivintagelover.solidglass
+Version: 26.1
+Architecture: iphoneos-arm
+Maintainer: iOS26by4s67
+Depends: firmware (>= 1.0)
+Filename: debs/com.ivintagelover.solidglass_26.1_iphoneos-arm.deb
+Size: 22914298
+MD5sum: 35f4f169a680bd95c316dcb08716cef3
+SHA1: e8ed2ca70694106b238f24fd0e25727ab79640f9
+SHA256: ba2150cb600690fe62bb35df7f2b86ce24863e0a7a0d3097e13b7f1458943d59
+Section: Themes
+Description: iOS 26 icons for older devices.
+Author: iVintageLover
+Depiction: https://ios26by4s67.github.io/depictions/com.ivintagelover.solidglass.html
+Icon: https://ios26by4s67.github.io/assets/com.ivintagelover.solidglass.png
+Name: Solid Glass 26
+Tags: compatible_min::ios1.0, compatible_max::ios17.5
+
+Package: com.ivintagelover.solidglass18
+Version: 18.1
+Architecture: iphoneos-arm
+Maintainer: iOS26by4s67
+Depends: firmware (>= 1.0)
+Filename: debs/com.ivintagelover.solidglass18_18.1_iphoneos-arm.deb
+Size: 3475540
+MD5sum: e1366edcb2fe1363a1b2855ee3cfe349
+SHA1: 940afd1678046ce5ec379fefa76188a352fb8dac
+SHA256: 0b0e24be4bd5cafe4d3d4421a18f56c1f4063c35445aabe4ac96b6caee7b1626
+Section: Themes
+Description: iOS 18 icons for older devices.
+Author: iVintageLover
+Depiction: https://ios26by4s67.github.io/depictions/com.ivintagelover.solidglass18.html
+Icon: https://ios26by4s67.github.io/assets/com.ivintagelover.solidglass18.png
+Name: Solid Glass 18
+Tags: compatible_min::ios1.0, compatible_max::ios17.5
+
