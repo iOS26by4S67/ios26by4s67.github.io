@@ -35,15 +35,15 @@ Icon: https://ios26by4s67.github.io/assets/4s67clock.png
 Name: 4S67Clock
 
 Package: com.ivintagelover.solidglass
-Version: 26.1-1
+Version: 26.1-2
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Depends: firmware (>= 1.0)
-Filename: debs/com.ivintagelover.solidglass_26.1-1_iphoneos-arm.deb
-Size: 22914298
-MD5sum: 425be148d9c9b6052c950450fc8b3457
-SHA1: c02667df4787bc56236ec7861fbd1ace53e59899
-SHA256: 95be0d07355e42f244c99305196da34a0b117a5211c689c95e887d9216ade8d5
+Filename: debs/com.ivintagelover.solidglass_26.1-2_iphoneos-arm.deb
+Size: 22939404
+MD5sum: a61940030b7fe902aa1b502ab881b2c5
+SHA1: 2fb4d4e9cf39279eddd2cfe0ea94326d5f0d074a
+SHA256: 212b1932a384502fb5c7ed0fb4b06ec2a00082c6514ea39d51c930a2fc923dfd
 Section: Themes
 Description: iOS 26 icons for older devices.
 Author: iVintageLover
@@ -53,15 +53,15 @@ Name: Solid Glass 26
 Tags: compatible_min::ios1.0, compatible_max::ios17.5
 
 Package: com.ivintagelover.solidglass18
-Version: 18.1-1
+Version: 18.1-2
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Depends: firmware (>= 1.0)
-Filename: debs/com.ivintagelover.solidglass18_18.1-1_iphoneos-arm.deb
-Size: 3475550
-MD5sum: 675f8415ed7d629f32063097cf755530
-SHA1: 55340fb36f54dd5c89e8ece5aa5850038f011e80
-SHA256: 693dc34178024b79bf5a966cdd2265f2a94c0ada11cadf30fc81dae0cab511a5
+Filename: debs/com.ivintagelover.solidglass18_18.1-2_iphoneos-arm.deb
+Size: 3482154
+MD5sum: e0d9c3e4253a9ca231f92f6468ad0659
+SHA1: 11f05f369c7646c532ef8e03698957f70e19e49b
+SHA256: 1338e7dda4ecdaf694433c3cccf2b42bddea96140e002f095a60de198e34d9f1
 Section: Themes
 Description: iOS 18 icons for older devices.
 Author: iVintageLover
