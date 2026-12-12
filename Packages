@@ -1,14 +1,14 @@
 Package: com.ios26by4s67.4s67board
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 992
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67board_1.0.0_iphoneos-arm.deb
-Size: 651522
-MD5sum: 87e46d2a8dd746410f2ddfd1338fcabb
-SHA1: 9c320822c408a119537ef0f86fdce094d69e07e8
-SHA256: cea9b4946657b4f52f6b1084aa5db3b1c2ec79155412b253ce31554ca9f5bbcf
+Filename: debs/com.ios26by4s67.4s67board_1.0.1_iphoneos-arm.deb
+Size: 676162
+MD5sum: f1ff50772f1e46e06b82b7b7f6e96174
+SHA1: abfde4752618316141d618ab4129b81fb9b55189
+SHA256: 1920b2b73d27c7d62812571414997117a4d1e96b27ebf2df239518c9524a6db6
 Section: 4S67Board
 Description: Движок тем в стиле iOS 26 для iOS 7 – 10.3.4: темы иконок, скругление углов, масштаб иконок и скрытие подписей.
 Author: 4S67
@@ -17,15 +17,15 @@ Icon: https://ios26by4s67.github.io/assets/4s67board.png
 Name: 4S67Board
 
 Package: com.ivintagelover.solidglass
-Version: 26.1
+Version: 26.1-1
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Depends: firmware (>= 1.0)
-Filename: debs/com.ivintagelover.solidglass_26.1_iphoneos-arm.deb
-Size: 22914298
-MD5sum: 35f4f169a680bd95c316dcb08716cef3
-SHA1: e8ed2ca70694106b238f24fd0e25727ab79640f9
-SHA256: ba2150cb600690fe62bb35df7f2b86ce24863e0a7a0d3097e13b7f1458943d59
+Filename: debs/com.ivintagelover.solidglass_26.1-1_iphoneos-arm.deb
+Size: 22914278
+MD5sum: dbb08f28c99c9231c49e706aee597d3d
+SHA1: a1031ac9f85c1b996c66073b53d3d4459694b142
+SHA256: 4d6053bf339fb62f3dcf1d0a6679d204537e52a1be16f32fb360e4b807c47e72
 Section: Themes
 Description: iOS 26 icons for older devices.
 Author: iVintageLover
@@ -35,15 +35,15 @@ Name: Solid Glass 26
 Tags: compatible_min::ios1.0, compatible_max::ios17.5
 
 Package: com.ivintagelover.solidglass18
-Version: 18.1
+Version: 18.1-1
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Depends: firmware (>= 1.0)
-Filename: debs/com.ivintagelover.solidglass18_18.1_iphoneos-arm.deb
-Size: 3475540
-MD5sum: e1366edcb2fe1363a1b2855ee3cfe349
-SHA1: 940afd1678046ce5ec379fefa76188a352fb8dac
-SHA256: 0b0e24be4bd5cafe4d3d4421a18f56c1f4063c35445aabe4ac96b6caee7b1626
+Filename: debs/com.ivintagelover.solidglass18_18.1-1_iphoneos-arm.deb
+Size: 3475558
+MD5sum: 41a3a7ff02a3f5aaa64def60789ab87e
+SHA1: 5436a369b2cca0f57fc449f51eff90f51826a654
+SHA256: a4228f470e9a6692fb6ba309a351168e0c45f46ed1a581ca6284362244d8cb4d
 Section: Themes
 Description: iOS 18 icons for older devices.
 Author: iVintageLover
