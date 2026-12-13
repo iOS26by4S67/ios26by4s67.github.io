@@ -1,14 +1,14 @@
 Package: com.ios26by4s67.4s67board
-Version: 0.1.8
+Version: 0.1.9
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 748
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67board_0.1.8_iphoneos-arm.deb
-Size: 334218
-MD5sum: 12925fdaf8c69dce05dfb33bc0608c47
-SHA1: cdacf4b135e8dcf65dc1c3b4cf8930b4ca3f7e95
-SHA256: 671bbbea82f7fcc39a622b44649b812492644f1318057fed082a58e65ef661fc
+Filename: debs/com.ios26by4s67.4s67board_0.1.9_iphoneos-arm.deb
+Size: 333844
+MD5sum: 28b8118f1281a15e7313c67935367cfc
+SHA1: d3adb6c258e1f0e724d4d1b58757b9a32d6fc501
+SHA256: 0adf5cb45b93683650e701b5f8ffcb23340fdd50a273b622731444fcac514e73
 Section: 4S67Board
 Description: Движок тем в стиле iOS 26 для iOS 7 – 10.3.4: темы иконок, скругление углов, масштаб иконок и скрытие подписей.
 Author: 4S67
