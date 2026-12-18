@@ -35,18 +35,18 @@ Icon: https://ios26by4s67.github.io/assets/4s67clock.png
 Name: 4S67Clock
 
 Package: com.ios26by4s67.4s67elements
-Version: 0.1.4
+Version: 0.1.5
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
-Installed-Size: 712
+Installed-Size: 716
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67elements_0.1.4_iphoneos-arm.deb
-Size: 186918
-MD5sum: 0ad3f4da4664a2009e7c78f6b7ee0597
-SHA1: dfe17015f1d5ed06fcc9234c9bb092fa1feee294
-SHA256: af1296a568c8faa27e3d8a09c2cb362160522e3b5ff2fc7fea45ac8eb73f52e6
+Filename: debs/com.ios26by4s67.4s67elements_0.1.5_iphoneos-arm.deb
+Size: 189358
+MD5sum: 4f9e7187cf88293d56f956a155fd672c
+SHA1: 4f2781aa99351a2b62b0ba48ab6679732fd96f42
+SHA256: 79e519c00bb99418383c72994f9fbd8dccfa45dcaeaddfc641a11856026e5799
 Section: 4S67Board
-Description: Элементы iOS 26: пункт управления сверху, круглый стеклянный док, полоска «Домой» с жестами вместо кнопки «Домой», разблокировка смахиванием вверх, фонарик и камера на экране блокировки, уведомления внизу и уведомления-стекло, «Настройки» в стиле iOS 26.
+Description: Элементы iOS 26: пункт управления сверху, круглый стеклянный док, полоска «Домой» с жестами вместо кнопки «Домой», разблокировка смахиванием вверх, фонарик и камера на экране блокировки, уведомления внизу и уведомления-стекло, «Настройки» в стиле iOS 26, виджеты-стекло, центр уведомлений смахиванием вверх.
 Author: 4S67
 Depiction: https://ios26by4s67.github.io/depictions/com.ios26by4s67.4s67elements.html
 Icon: https://ios26by4s67.github.io/assets/4s67elements.png
