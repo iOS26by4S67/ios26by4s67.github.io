@@ -35,16 +35,16 @@ Icon: https://ios26by4s67.github.io/assets/4s67clock.png
 Name: 4S67Clock
 
 Package: com.ios26by4s67.4s67elements
-Version: 0.1.8
+Version: 0.1.9
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 780
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67elements_0.1.8_iphoneos-arm.deb
-Size: 205704
-MD5sum: e8a999dd9ad082ea08ca2b09bf238012
-SHA1: 73988ed0f04001f1b78b210f639ddec83f03546e
-SHA256: 7d6da6e6470f82a55d7a1b76b0a134ba0f86b807bc59b153c6fe5e68eb43bb4b
+Filename: debs/com.ios26by4s67.4s67elements_0.1.9_iphoneos-arm.deb
+Size: 218752
+MD5sum: 468ced2b3c0bf74155b75c26b590f051
+SHA1: 97c5af127bda338685714e328914515357d14713
+SHA256: 2453d9264f1f3cacfad9bc5d431f89d1a8428bc8238dc7829de0f62cfa0e150b
 Section: 4S67Board
 Description: Элементы iOS 26: пункт управления сверху, круглый стеклянный док, полоска «Домой» с жестами вместо кнопки «Домой», разблокировка смахиванием вверх, фонарик и камера на экране блокировки, уведомления внизу и уведомления-стекло, «Настройки» в стиле iOS 26, виджеты-стекло, центр уведомлений смахиванием вверх.
 Author: 4S67
