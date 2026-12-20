@@ -1,14 +1,14 @@
 Package: com.ios26by4s67.4s67board
-Version: 0.1.15
+Version: 0.1.16
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 748
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67board_0.1.15_iphoneos-arm.deb
-Size: 344578
-MD5sum: 3277f527ad5900a13061737467b196f6
-SHA1: 21974403beb515791e49611ecf198f2c6f33f4bd
-SHA256: 1921f8a8c26adbe042b99f4a9a81c215575e8d81ddb0040e34d94a814884677b
+Filename: debs/com.ios26by4s67.4s67board_0.1.16_iphoneos-arm.deb
+Size: 345886
+MD5sum: e592f6920fefc50eed4bc93460d2548c
+SHA1: 01edd37942546ee64ab716f456c01822d9368b31
+SHA256: 0dd407cc284df3bb39cf68c16621e4f62f01d7f44074139acc0fff7de84c212d
 Section: 4S67Board
 Description: Движок тем в стиле iOS 26 для iOS 7 – 10.3.4: темы иконок, скругление углов, масштаб иконок и скрытие подписей.
 Author: 4S67
@@ -35,16 +35,16 @@ Icon: https://ios26by4s67.github.io/assets/4s67clock.png
 Name: 4S67Clock
 
 Package: com.ios26by4s67.4s67elements
-Version: 0.2.0~beta3
+Version: 0.2.0~beta4
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 848
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67elements_0.2.0~beta3_iphoneos-arm.deb
-Size: 244116
-MD5sum: 3758218fdf0517c79a5e645573d62a2c
-SHA1: d7cb242c09fd28237d6ad84abaede683a3dd45d9
-SHA256: 245aa38c3ecce691e7d9f5c4068360acc7248be1175b3468a527203760d27bfc
+Filename: debs/com.ios26by4s67.4s67elements_0.2.0~beta4_iphoneos-arm.deb
+Size: 244902
+MD5sum: d8061091d5da6854fbcbdeb9296a985b
+SHA1: e1eb7c52f75618724504505b5d145326904c64ab
+SHA256: b5698c98e71f2c94e7bb2aa3a4012a23cb540ac68aee79ec59a6f3f85068cc6b
 Section: 4S67Board
 Description: Элементы iOS 26: пункт управления сверху, круглый стеклянный док, полоска «Домой» с жестами вместо кнопки «Домой», разблокировка смахиванием вверх, фонарик и камера на экране блокировки, уведомления внизу и уведомления-стекло, «Настройки» в стиле iOS 26, виджеты-стекло, центр уведомлений смахиванием вверх.
 Author: 4S67
