@@ -17,16 +17,16 @@ Icon: https://ios26by4s67.github.io/assets/4s67board.png
 Name: 4S67Board
 
 Package: com.ios26by4s67.4s67clock
-Version: 0.1.6
+Version: 0.1.7
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
-Installed-Size: 616
+Installed-Size: 652
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67clock_0.1.6_iphoneos-arm.deb
-Size: 241776
-MD5sum: feb407432100ba43d6cdde23d3653866
-SHA1: 04917b42b938a1f8a557fe40031999600832b68b
-SHA256: 49c9038965649aaf56a0bdb7dcc68365fb8ba9dc5f586677b4b5ddd313b7cdb6
+Filename: debs/com.ios26by4s67.4s67clock_0.1.7_iphoneos-arm.deb
+Size: 256526
+MD5sum: bca8a7f6710f80984f27dfc38a2b7293
+SHA1: 4504885fb9f555dc1834b9d71661e7f730f862b3
+SHA256: 509614c4c0c9f9e39b5772f421ff50482ebb4af77de9f409cd3bef9d92a7aa2d
 Section: 4S67Board
 Description: Объёмные часы в стиле iOS 26 на экране блокировки: стекло, объём, цвета, толщина и размер; цвет часов в строке статуса.
 Author: 4S67
@@ -35,16 +35,16 @@ Icon: https://ios26by4s67.github.io/assets/4s67clock.png
 Name: 4S67Clock
 
 Package: com.ios26by4s67.4s67elements
-Version: 0.2.0~beta5
+Version: 0.2.0~beta6
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 848
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67elements_0.2.0~beta5_iphoneos-arm.deb
-Size: 249516
-MD5sum: c28fcd35de2537e63697385031030b2e
-SHA1: 35efabc02695af1cdd7c2f117d92f5e4a7d703ba
-SHA256: 023848b56619f199c8c0abd0d96ab5d6bf39ae01a5b853c9f8fb36908ce10981
+Filename: debs/com.ios26by4s67.4s67elements_0.2.0~beta6_iphoneos-arm.deb
+Size: 251100
+MD5sum: c41ef30ea0a9349acf77477fe134e7c0
+SHA1: eae70fe2fa463e7b14d63a7a629fdec7e6b57267
+SHA256: 43fc5295e9684878dab4aed0de6f9d0fc6822c442264729cbcd6deea8f1014c9
 Section: 4S67Board
 Description: Элементы iOS 26: пункт управления сверху, круглый стеклянный док, полоска «Домой» с жестами вместо кнопки «Домой», разблокировка смахиванием вверх, фонарик и камера на экране блокировки, уведомления внизу и уведомления-стекло, «Настройки» в стиле iOS 26, виджеты-стекло, центр уведомлений смахиванием вверх.
 Author: 4S67
