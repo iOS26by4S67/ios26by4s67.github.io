@@ -17,16 +17,16 @@ Icon: https://ios26by4s67.github.io/assets/4s67board.png
 Name: 4S67Board
 
 Package: com.ios26by4s67.4s67clock
-Version: 0.1.9
+Version: 0.1.10
 Architecture: iphoneos-arm
 Maintainer: iOS26by4s67
 Installed-Size: 704
 Depends: mobilesubstrate, preferenceloader, firmware (>= 7.0), firmware (<< 11.0)
-Filename: debs/com.ios26by4s67.4s67clock_0.1.9_iphoneos-arm.deb
-Size: 260144
-MD5sum: bb21f86e0070b732923cfaeadea6c9ce
-SHA1: 8cee830581121a0cf73b3cd717610927a4ebc336
-SHA256: 66d7ce0d2bbc083f1a9f3906fb338c0e324b53a5bd99d8c0cfe4a51e4409eb97
+Filename: debs/com.ios26by4s67.4s67clock_0.1.10_iphoneos-arm.deb
+Size: 260968
+MD5sum: 265b858bcaaaec72fde44ea91df1b90b
+SHA1: 45aa49904cda97c8a420c7aba71abd150ac20037
+SHA256: 759af74206a056891f481f8cad04075f453bfac1106c55ec4ef5f9046b919632
 Section: 4S67Board
 Description: Объёмные часы в стиле iOS 26 на экране блокировки: стекло, объём, цвета, толщина и размер; цвет часов в строке статуса.
 Author: 4S67
